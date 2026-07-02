@@ -1,0 +1,20 @@
+server:
+  port: 8090
+hm:
+  db:
+    database: hm-user
+  swagger:
+    title: "黑马商城交易服务接口文档"
+    package: "com.hmall.user.controller"
+  jwt:
+    location: classpath:hmall.jks
+    alias: hmall
+    password: hmall123
+    tokenTTL: 30m
+    #不用登录校验
+    auth:
+      excludePaths:
+        - /search/**
+        - /users/login
+        - /items/**
+        - /hi
